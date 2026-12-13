@@ -1,4 +1,4 @@
-function Get-CATemplate {
+function Get-CATemplatePSPKI {
 <#
 .ExternalHelp PSPKI.Help.xml
 #>

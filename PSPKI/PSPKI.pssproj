@@ -96,7 +96,7 @@ dir $source -file | copy-item -dest ($target + "\") -exclude $exclude -force</Po
     <Compile Include="Server\Add-AuthorityInformationAccess.ps1" />
     <Compile Include="Server\Add-CertificationAuthorityAcl.ps1" />
     <Compile Include="Server\Add-CAKRACertificate.ps1" />
-    <Compile Include="Server\Add-CATemplate.ps1" />
+    <Compile Include="Server\Add-CATemplatePSPKI.ps1" />
     <Compile Include="Server\Add-CertificateTemplateAcl.ps1" />
     <Compile Include="Server\Add-CRLDistributionPoint.ps1" />
     <Compile Include="Server\Add-ExtensionList.ps1" />
@@ -123,7 +123,7 @@ dir $source -file | copy-item -dest ($target + "\") -exclude $exclude -force</Po
     <Compile Include="Server\Get-CAKRACertificate.ps1" />
     <Compile Include="Server\Get-CertificationAuthorityDbSchema.ps1" />
     <Compile Include="Server\Get-CertificationAuthorityAcl.ps1" />
-    <Compile Include="Server\Get-CATemplate.ps1" />
+    <Compile Include="Server\Get-CATemplatePSPKI.ps1" />
     <Compile Include="Server\Get-CertificateRevocationListFlag.ps1" />
     <Compile Include="Server\Get-CertificateTemplate.ps1" />
     <Compile Include="Server\Get-CertificateTemplateAcl.ps1" />
@@ -150,7 +150,7 @@ dir $source -file | copy-item -dest ($target + "\") -exclude $exclude -force</Po
     <Compile Include="Server\Remove-AuthorityInformationAccess.ps1" />
     <Compile Include="Server\Remove-CertificationAuthorityAcl.ps1" />
     <Compile Include="Server\Remove-CAKRACertificate.ps1" />
-    <Compile Include="Server\Remove-CATemplate.ps1" />
+    <Compile Include="Server\Remove-CATemplatePSPKI.ps1" />
     <Compile Include="Server\Remove-CertificateTemplate.ps1" />
     <Compile Include="Server\Remove-CertificateTemplateAcl.ps1" />
     <Compile Include="Server\Remove-CRLDistributionPoint.ps1" />
@@ -171,7 +171,7 @@ dir $source -file | copy-item -dest ($target + "\") -exclude $exclude -force</Po
     <Compile Include="Server\Set-CACryptographyConfig.ps1" />
     <Compile Include="Server\Set-CAKRACertificate.ps1" />
     <Compile Include="Server\Set-CertificationAuthorityAcl.ps1" />
-    <Compile Include="Server\Set-CATemplate.ps1" />
+    <Compile Include="Server\Set-CATemplatePSPKI.ps1" />
     <Compile Include="Server\Set-CertificateExtension.ps1" />
     <Compile Include="Server\Set-CertificateTemplateAcl.ps1" />
     <Compile Include="Server\Set-CertificateValidityPeriod.ps1" />

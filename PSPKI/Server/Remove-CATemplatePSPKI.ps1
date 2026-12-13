@@ -1,4 +1,4 @@
-function Remove-CATemplate {
+function Remove-CATemplatePSPKI {
 <#
 .ExternalHelp PSPKI.Help.xml
 #>
